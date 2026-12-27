@@ -1,126 +1,182 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Evlara Studio creates playful, polished mobile games designed to bring a little more fun to every day.">
-<title>Evlara Studio | Playful Games</title>
-<link rel="stylesheet" href="styles.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evlara Studio | Mobile Game Developer</title>
+<meta name="description" content="Evlara Studio is an independent game studio making simple, fun and easy-to-play mobile games.">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#22d36b;--k:#000;--w:#fff;--m:#b9c4bd;--l:#1f3327}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--k);color:var(--w);font:17px/1.7 "DM Sans",system-ui,sans-serif}
+a{color:var(--g)}
+h1,h2,h3,.logo{font-family:"Chakra Petch",sans-serif;line-height:1.15}
+.wrap{max-width:1040px;margin:auto;padding:0 22px}
+header{border-bottom:1px solid var(--l);position:sticky;top:0;background:var(--k);z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding-block:14px}
+.logo{font-size:1.35rem;color:var(--w);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo i{width:30px;height:30px;background:var(--g);color:var(--k);display:grid;place-items:center;font-style:normal}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:var(--w);text-decoration:none;border-bottom:2px solid transparent;font-size:.95rem}
+nav a:hover,nav a.on{border-color:var(--g);color:var(--g)}
+.page{padding-block:64px;min-height:65vh}
+h1{font-size:clamp(2.3rem,7vw,4.4rem);margin-bottom:20px}
+h2{font-size:1.5rem;margin:36px 0 10px}
+h3{color:var(--g);font-size:1.25rem;margin-bottom:6px}
+p,li{color:var(--m);max-width:70ch}
+ul{padding-left:20px}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center}
+.pad{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:300px;width:100%;justify-self:center}
+.pad b{aspect-ratio:1;border:1px solid var(--l)}
+.pad b:nth-child(2),.pad b:nth-child(4),.pad b:nth-child(6),.pad b:nth-child(8){background:var(--g);border:0}
+.pad b:nth-child(5){background:var(--w)}
+.btn{display:inline-block;margin:26px 12px 0 0;padding:12px 24px;background:var(--g);color:var(--k);border:2px solid var(--g);font:700 1rem "DM Sans",sans-serif;text-decoration:none;cursor:pointer}
+.btn.alt{background:none;color:var(--w);border-color:var(--w)}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:20px}
+.cols div{border-top:3px solid var(--g);padding-top:16px}
+.band{background:var(--w);color:var(--k);padding:30px;margin-top:56px}
+.band p{color:#222}
+form{display:grid;gap:14px;max-width:520px;margin-top:24px}
+input,textarea{width:100%;padding:13px;background:var(--k);color:var(--w);border:1px solid #3d5c49;font:inherit}
+:focus-visible{outline:2px solid var(--w);outline-offset:2px}
+footer{border-top:1px solid var(--l);padding:28px 0;font-size:.9rem}
+footer a{margin-right:16px;display:inline-block}
+@media(max-width:720px){.hero,.cols{grid-template-columns:1fr}.page{padding-block:40px}}
+html{scroll-behavior:smooth}
+#games{scroll-margin-top:110px;margin-top:64px}
+.game{display:grid;grid-template-columns:144px 1fr;gap:32px;padding:44px 0;border-top:1px solid var(--l)}
+.game img{border-radius:28px;border:2px solid var(--g)}
+.game h2{margin-top:0}
+.game ul{margin-top:10px;color:var(--g)}
+@media(max-width:600px){.game{grid-template-columns:1fr;gap:18px}.game img{width:112px;height:112px}}
+</style>
 </head>
 <body>
+<header><div class="wrap">
+<a class="logo" href="#home"><i>E</i>Evlara Studio</a>
+<nav><a href="#home">Home</a><a href="#games">Games</a><a href="#about">About Us</a><a href="#privacy">Privacy Policy</a><a href="#disclaimer">Disclaimer</a><a href="#contact">Contact Us</a></nav>
+</div></header>
 
-<div class="announcement">✦ Independent Game Studio · Made for Curious Minds</div>
-
-<header>
-<a class="brand" href="index.html">
-<span class="logo">E</span> Evlara <span>Studio</span>
-</a>
-<nav>
-<a href="index.html">Home</a>
-<a href="#games">Our Games</a>
-<a href="about.html">About Us</a>
-<a class="contact-btn" href="#contact">Contact ↗</a>
-</nav>
-</header>
-
-<main>
-<section class="hero">
-<div class="hero-content">
-<div class="eyebrow">WELCOME TO EVLARA STUDIO</div>
-<h1>Small Moments.<br><span>Big Fun.</span></h1>
-<p>We create entertaining mobile games that spark curiosity, challenge your creativity, and make everyday moments more enjoyable.</p>
-<div class="actions">
-<a class="primary-btn" href="#games">Explore Our Games ↗</a>
-<a class="secondary-btn" href="about.html">Meet The Studio</a>
-</div>
-<div class="note">✦ Thoughtful play, one level at a time.</div>
-</div>
-
-<div class="hero-art">
-<div class="orbit"></div>
-<div class="puzzle-card">
-<div class="card-top">EVLARA / PLAY LAB <span>● LIVE</span></div>
-<div class="puzzle-grid">
-<div>↗</div><div>✦</div><div>↘</div>
-<div>○</div><div>✳</div><div>↖</div>
-</div>
-<div class="card-bottom">CURIOUS BY DESIGN</div>
-</div>
-<div class="floating one">✦ PLAY</div>
-<div class="floating two">THINK DIFFERENT ↗</div>
-</div>
-</section>
-
-<section class="intro">
-<div class="eyebrow">WHAT WE DO</div>
-<div class="intro-grid">
-<h2>We believe great games make you feel <span>something.</span></h2>
+<main class="wrap">
+<section class="page" id="home">
+<div class="hero">
 <div>
-<p class="large">A clever “aha!” moment. A reason to try one more level. A smile during a busy day.</p>
-<p class="muted">Evlara Studio is an independent game brand focused on creating accessible, enjoyable mobile experiences with care for every detail.</p>
+<h1>Games made to be picked up and played</h1>
+<p>Evlara Studio is an independent game studio making puzzle games for Amazon tablets, with simple controls, clean visuals and gameplay that fits into a short break or a long evening.</p>
+<a class="btn" href="#games">See our games</a><a class="btn alt" href="#contact">Contact us</a>
 </div>
+<div class="pad" aria-hidden="true"><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
 </div>
+<div id="games">
+<article class="game">
+<img src="data:image/png;base64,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" alt="Arrow Jam - Tap Out Maze icon" width="144" height="144">
+<div><h2>Arrow Jam - Tap Out Maze</h2><p>An arrow puzzle where order matters. Tap an arrow to send it out of the maze, but only if its path is clear. Plan ahead and empty the whole board.</p><ul><li>Tap the right arrow first</li><li>Think before you move</li><li>Clear the maze to win</li></ul>
+<a class="btn" href="https://www.amazon.com/gp/product/B0HTKLGM24" target="_blank" rel="noopener">Download on Amazon</a></div>
+</article>
+<article class="game">
+<img src="data:image/png;base64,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" alt="Color Connect the Dots icon" width="144" height="144">
+<div><h2>Color Connect the Dots</h2><p>Draw a line between two dots of the same color. Lines cannot cross, so every path needs a little thought. Calm to play, tricky to master.</p><ul><li>Match the colors</li><li>Keep paths from crossing</li><li>Good for short breaks</li></ul>
+<a class="btn" href="https://www.amazon.com/gp/product/B0HWMH74SR" target="_blank" rel="noopener">Download on Amazon</a></div>
+</article>
+<article class="game">
+<img src="data:image/png;base64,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" alt="DOP: Delete One Part icon" width="144" height="144">
+<div><h2>DOP: Delete One Part</h2><p>Look at the picture, find the part that is hiding something, and erase it with your finger. Each scene is a small riddle with a surprise underneath.</p><ul><li>Erase one part</li><li>Discover what is hidden</li><li>Train your observation</li></ul>
+<a class="btn" href="https://www.amazon.com/gp/product/B0HXB2QQY2" target="_blank" rel="noopener">Download on Amazon</a></div>
+</article>
+</div>
+<p>Our games are available for Amazon Fire tablets. Tap a download button, sign in to your Amazon account and install from the Amazon Appstore.</p>
+<h2>What we care about</h2>
+<div class="cols">
+<div><h3>Easy to learn</h3><p>You should understand a game within the first minute, without a long tutorial.</p></div>
+<div><h3>Smooth on phones</h3><p>We aim for light games that run well on everyday devices, not only flagships.</p></div>
+<div><h3>Fair to players</h3><p>Our games may be free and supported by ads. We want ads to stay out of the way of play.</p></div>
+</div>
+<div class="band"><h3 style="color:#000">Have feedback or found a bug?</h3><p>Tell us the game name and your device model, and describe what happened. <a href="#contact" style="color:#000">Send us a message</a>.</p></div>
 </section>
 
-<section class="games" id="games">
-<div class="eyebrow">MADE TO BE PLAYED</div>
-<h2>Meet Our <span>Games.</span></h2>
-
-<div class="game-card">
-<div class="game-art">
-<div class="dop-logo">
-<strong>DOP</strong>
-<span>DELETE ONE<br>PART</span>
-</div>
-<div class="sticker">PUZZLE<br>TIME!</div>
-</div>
-
-<div class="game-info">
-<div class="eyebrow">✦ EVLARA ORIGINAL</div>
-<h3>DOP: Delete One Part Puzzle</h3>
-<p>Look closely, think creatively, and erase the right detail to solve playful brain teasers. A fun puzzle experience designed for curious minds.</p>
-<div class="tags">
-<span>Puzzle</span><span>Brain Teaser</span><span>Casual</span>
-</div>
-<div class="game-footer">Game details coming soon <span>↗</span></div>
-</div>
-</div>
-<p class="small-note">Official store links will be added when our game is published.</p>
+<section class="page" id="about">
+<h1>About us</h1>
+<p>Evlara Studio is a game development studio focused on mobile games. We design, build and maintain our own titles, from the first idea to updates after release.</p>
+<h2>Our goal</h2>
+<p>To make games that are enjoyable, clear and accessible to as many people as possible. We prefer a small idea done well over a big idea done halfway.</p>
+<h2>How we work</h2>
+<ul>
+<li>We sketch an idea and build a small playable version first.</li>
+<li>We test it, fix what feels confusing, and improve the controls.</li>
+<li>After release we read player feedback and ship updates.</li>
+</ul>
 </section>
 
-<section class="values">
-<div class="eyebrow">THE EVLARA APPROACH</div>
-<h2>Made With Care.<br><span>Built Around Play.</span></h2>
-<div class="value-grid">
-<div><b>01</b><h3>Easy to Enjoy</h3><p>Welcoming experiences that are simple to pick up and satisfying to explore.</p></div>
-<div><b>02</b><h3>Curiosity First</h3><p>Creative ideas that invite players to experiment and discover new solutions.</p></div>
-<div><b>03</b><h3>Details Matter</h3><p>We care about the small details that make every interaction feel special.</p></div>
-</div>
+<section class="page" id="privacy">
+<h1>Privacy policy</h1>
+<p>Last updated: December 27, 2026</p>
+<p>This policy explains how Evlara Studio ("we", "us") handles information when you use our mobile games and this website.</p>
+<h2>Information we collect</h2>
+<p>We do not ask you to create an account. If you email us, we receive your email address and whatever you include in the message. Third-party services inside our games may automatically collect information such as your IP address, advertising ID and other device identifiers, device model, operating system, app interactions, diagnostics and approximate location.</p>
+<h2>How information is used</h2>
+<p>Information is used to run and improve our games, fix errors, show advertising, measure ad performance, prevent fraud and reply to your messages.</p>
+<h2>Advertising and third-party services</h2>
+<p>Our games may use Google AdMob to show ads. Google and its partners may use device identifiers to show personalised or non-personalised ads. Please read:</p>
+<ul>
+<li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+<li><a href="https://policies.google.com/technologies/partner-sites">How Google uses information from apps that use its services</a></li>
+</ul>
+<p>Downloads through the Amazon Appstore are also covered by Amazon's own privacy notice.</p>
+<h2>Your choices</h2>
+<p>You can reset or delete your advertising ID, or limit ad personalisation, in your device settings. Where the law requires consent (for example in the EEA, UK and Switzerland), we ask for it before personalised ads are shown. You can stop further collection by uninstalling the game.</p>
+<h2>Children's privacy</h2>
+<p>Our games are intended for a general audience and are not directed at children under 13. We do not knowingly collect personal information from children. If you believe a child has sent us information, contact us and we will delete it.</p>
+<h2>Retention, security and your rights</h2>
+<p>We keep messages only as long as needed to handle them. We take reasonable steps to protect information, but no method of transmission is fully secure. Depending on where you live, you may ask to access, correct or delete your personal data by emailing us.</p>
+<h2>Changes and contact</h2>
+<p>We may update this policy and will change the date above when we do. Questions: <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></p>
 </section>
 
-<section class="contact" id="contact">
-<div>
-<div class="eyebrow">SAY HELLO</div>
-<h2>Have a Question<br>or an Idea?</h2>
-<p>For game support, feedback, or business enquiries, we'd love to hear from you.</p>
-</div>
-<a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com ↗</a>
+<section class="page" id="disclaimer">
+<h1>Disclaimer</h1>
+<h2>General information</h2>
+<p>The content on this website is for general information only. We try to keep it accurate but make no warranty that it is complete or current.</p>
+<h2>Games and availability</h2>
+<p>Our games are provided "as is" for entertainment. We do not guarantee they will be free of errors or available on every device. To the extent permitted by law, we are not liable for loss arising from their use.</p>
+<h2>Advertisements and external links</h2>
+<p>Ads and links may lead to services run by others. We do not control or endorse them and are not responsible for their content or practices.</p>
+<h2>Trademarks</h2>
+<p>The Evlara Studio name and logo belong to us. Other names and marks belong to their respective owners.</p>
+</section>
+
+<section class="page" id="contact">
+<h1>Contact us</h1>
+<p>Questions, bug reports or business enquiries: <a href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></p>
+<form id="f">
+<input id="n" placeholder="Your name" aria-label="Your name" required>
+<input id="s" placeholder="Subject" aria-label="Subject" required>
+<textarea id="t" rows="6" placeholder="Your message" aria-label="Your message" required></textarea>
+<div><button class="btn" style="margin:0" type="submit">Open in email app</button></div>
+</form>
 </section>
 </main>
 
-<footer>
-<div class="brand"><span class="logo">E</span> Evlara <span>Studio</span></div>
-<p>Playful Games. Thoughtfully Made.</p>
-<div class="footer-links">
-<a href="index.html">Home</a>
-<a href="about.html">About</a>
-<a href="#games">Games</a>
-<a href="mailto:YOUR_EMAIL@example.com">Contact</a>
-</div>
-<div class="copyright">© 2026 Evlara Studio. All rights reserved.</div>
-</footer>
+<footer><div class="wrap">
+<a href="#privacy">Privacy Policy</a><a href="#disclaimer">Disclaimer</a><a href="#contact">Contact Us</a>
+<p>© 2026 Evlara Studio. All rights reserved.</p>
+</div></footer>
 
-<script src="script.js"></script>
+<script>
+const pages=[...document.querySelectorAll('.page')];
+function show(){
+  const g=location.hash==='#games';
+  const id=pages.some(p=>'#'+p.id===location.hash)?location.hash:'#home';
+  pages.forEach(p=>p.hidden='#'+p.id!==id);
+  document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.hash===id));
+  g?document.getElementById('games').scrollIntoView():scrollTo(0,0);
+}
+addEventListener('hashchange',show);show();
+document.getElementById('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=i=>encodeURIComponent(document.getElementById(i).value);
+  location.href=`mailto:YOUR_EMAIL@example.com?subject=${v('s')}&body=${v('t')}%0A%0A${v('n')}`;
+});
+</script>
 </body>
 </html>
